@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+pandas_ta
+python-dotenv
+requests
+APScheduler
+MetaTrader5
+yfinance
