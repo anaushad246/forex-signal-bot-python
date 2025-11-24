@@ -1,6 +1,6 @@
 # multi_pair_runner.py (Upgraded)
 import os, logging, time
-from .price_action_fibo import detect_signal_for_symbol
+from price_action_fibo import detect_signal_for_symbol
 import requests
 
 logger = logging.getLogger("multi_pair_runner")

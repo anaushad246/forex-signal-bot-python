@@ -10,8 +10,8 @@ import uvicorn
 
 # --- NEW IMPORTS ---
 # We now import the main runner function and its config
-from .multi_pair_runner import run_once 
-from .config import SCHEDULE_MINUTES, ENV 
+from multi_pair_runner import run_once 
+from config import SCHEDULE_MINUTES, ENV 
 # --- END NEW IMPORTS ---
 
 logging.basicConfig(level=logging.INFO if ENV == "production" else logging.DEBUG)

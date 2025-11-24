@@ -1,7 +1,8 @@
 fastapi
 uvicorn
 pandas
-pandas_ta
+# pandas_ta
+pandas-ta-classic
 python-dotenv
 requests
 APScheduler

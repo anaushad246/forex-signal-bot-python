@@ -1,5 +1,7 @@
 # ema_strategy.py
-import pandas_ta as ta
+# import pandas_ta as ta
+import pandas_ta_classic as ta
+
 
 def ema_strategy(df, fast=20, slow=50):
     """
