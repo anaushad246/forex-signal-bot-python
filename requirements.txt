@@ -8,3 +8,4 @@ requests
 APScheduler
 MetaTrader5
 yfinance
+pydantic-settings
