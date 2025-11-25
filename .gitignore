@@ -175,5 +175,7 @@ poetry.toml
 pyrightconfig.json
 myenv/
 venv/
+*.session
+.gitignore
 
 # End of https://www.toptal.com/developers/gitignore/api/python

@@ -25,7 +25,7 @@ class FiboConfig:
     rsi_oversold: int = 30
     
     # Session
-    use_session_filter: bool = True
+    use_session_filter: bool = False
     session_start_utc: dtime = dtime(8, 0)
     session_end_utc: dtime = dtime(21, 0)
 
